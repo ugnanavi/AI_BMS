@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Large trained model
+soc_model.pkl
+
+# Raw NASA dataset
+NASA_DATA/
+
+# Generated sensor logs
+live_sensor_data.csv
+prediction_history.csv
+sensor_data.csv
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
